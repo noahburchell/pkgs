@@ -1,8 +1,8 @@
-module CUBE where
+module Cube where
 import Dancer.Types
 
-cubePkg :: Package
-cubePkg = Package
+pkg :: Package
+pkg = Package
   { pkgName = "app-misc/cube"
   , pkgVersion = "1.1.1"
   , pkgDeps = []
