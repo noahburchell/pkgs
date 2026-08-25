@@ -1,4 +1,5 @@
-module Cube where
+module Package where
+
 import Dancer.Types
 
 pkg :: Package
